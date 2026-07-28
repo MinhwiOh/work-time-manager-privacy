@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Instructions for requesting deletion of a Work Time Manager account and associated data." />
+  <title>Account and Data Deletion | Work Time Manager</title>
+  <style>
+    :root {
+      --background: #f5f7fb;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #5f6b7a;
+      --primary: #2563eb;
+      --border: #dce3ec;
+      --notice-bg: #eff6ff;
+      --notice-border: #93c5fd;
+      --max-width: 860px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .page {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 40px auto;
+      padding: 48px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgba(31, 41, 55, 0.08);
+    }
+    header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--primary);
+      font-size: 2.15rem;
+      line-height: 1.2;
+    }
+    .app-name { margin: 0 0 12px; font-size: 1.15rem; font-weight: 700; }
+    .updated { margin: 0; color: var(--muted); }
+    h2 { margin-top: 34px; margin-bottom: 12px; font-size: 1.3rem; line-height: 1.35; }
+    p { margin: 0 0 16px; }
+    ol, ul { margin: 0 0 18px; padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    .notice {
+      margin: 22px 0;
+      padding: 16px 18px;
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      border-radius: 10px;
+    }
+    .contact-card {
+      margin-top: 14px;
+      padding: 18px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .contact-card p { margin: 4px 0; }
+    a { color: var(--primary); overflow-wrap: anywhere; }
+    footer {
+      margin-top: 40px;
+      padding-top: 22px;
+      color: var(--muted);
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 640px) {
+      .page { width: 100%; margin: 0; padding: 28px 20px; border: 0; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Account and Data Deletion</h1>
+      <p class="app-name">Work Time Manager</p>
+      <p class="updated"><strong>Last updated:</strong> July 28, 2026</p>
+    </header>
+
+    <p>
+      This page explains how users can request deletion of a Work Time Manager
+      administrator account and associated workplace data.
+    </p>
+
+    <div class="notice">
+      Employees who use a workplace PIN should contact their workplace manager
+      to request correction, deactivation, or deletion of employee-related data.
+    </div>
+
+    <h2>How to Request Account Deletion</h2>
+    <ol>
+      <li>Send an email to <a href="mailto:johnnyoh0105@gmail.com">johnnyoh0105@gmail.com</a>.</li>
+      <li>Use the subject line: <strong>Work Time Manager Account Deletion Request</strong>.</li>
+      <li>Include the administrator email address used for the account.</li>
+      <li>Include the store or workplace name associated with the account.</li>
+      <li>
+        State whether you are requesting deletion of:
+        <ul>
+          <li>the administrator account only,</li>
+          <li>the associated workplace data only, or</li>
+          <li>both the administrator account and associated workplace data.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2>Data That May Be Deleted</h2>
+    <p>Depending on the request, deletion may include:</p>
+    <ul>
+      <li>The administrator account associated with Firebase Authentication.</li>
+      <li>Manager profile information stored in Cloud Firestore.</li>
+      <li>Employee records, including names, roles, status, and workplace PINs.</li>
+      <li>Punch-in and punch-out records.</li>
+      <li>Work schedules or shifts.</li>
+      <li>Weekly, bi-weekly, and monthly work summaries.</li>
+      <li>Workplace notices and related application data.</li>
+    </ul>
+
+    <h2>Verification</h2>
+    <p>
+      To protect workplace and employee data, identity and authorization verification may be required before a deletion request is completed. Additional information may be requested if necessary to confirm that the requester is authorized to delete the account or workplace data.
+    </p>
+
+    <h2>Processing Time</h2>
+    <p>
+      Deletion requests will normally be processed within 30 days after the request and any required verification are complete.
+    </p>
+
+    <h2>Data That May Be Retained</h2>
+    <p>
+      Some information may be retained when required by law or when reasonably necessary for security, fraud prevention, dispute resolution, enforcement of agreements, or legitimate recordkeeping purposes. Any retained information will be limited to what is necessary for those purposes.
+    </p>
+
+    <h2>Deletion of Selected Data Without Deleting the Account</h2>
+    <p>
+      A manager may use available App features to edit or deactivate employee records and manage workplace data. Requests to delete specific data without deleting the entire administrator account may also be sent to the developer using the contact information below.
+    </p>
+
+    <h2>Contact</h2>
+    <div class="contact-card">
+      <p><strong>Developer:</strong> Minhwi Oh</p>
+      <p><strong>Email:</strong> <a href="mailto:johnnyoh0105@gmail.com">johnnyoh0105@gmail.com</a></p>
+    </div>
+
+    <footer>© 2026 Work Time Manager. All rights reserved.</footer>
+  </main>
+</body>
+</html>
